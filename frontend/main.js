@@ -61,6 +61,9 @@ document.getElementById('approve-btn').onclick = function() {
             });
             html += '</ul>';
             showModal('用车审批', html);
+        })
+        .catch((error) => {
+            showTip('加载审批列表失败:' + error.message);
         });
 };
 
@@ -115,6 +118,7 @@ function login(e) {
 }
 
 function register(e) {
+    debugger;
     e.preventDefault();
     const username = document.getElementById('register-username').value.trim();
     const password = document.getElementById('register-password').value.trim();
@@ -123,7 +127,7 @@ function register(e) {
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({username, password})
     })
-    .then(res => res.json().then(data => ({status: res.status, data})))
+    .then(res => {return res.json().then(data => {return {status: res.status, data}})})
     .then(({status, data}) => {
         if (status === 200) {
             showTip('注册成功，请登录');
