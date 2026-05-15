@@ -1,0 +1,196 @@
+/* 全局提示DIV样式 */
+.tip-div {
+    display: none;
+    position: fixed;
+    left: 50%;
+    top: 30px;
+    transform: translateX(-50%);
+    background: #222;
+    color: #fff;
+    padding: 12px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    z-index: 99999;
+        font-weight: bold;
+        border: 2px solid #fff;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.25);
+    opacity: 0;
+    transition: opacity 0.4s;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    max-width: 90vw;
+    min-width: 120px;
+    text-align: center;
+    word-break: break-all;
+    white-space: pre-line;
+}
+.tab-header {
+    display: flex;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 18px;
+}
+.tab-btn {
+    flex: 1;
+    text-align: center;
+    padding: 12px 0 10px 0;
+    cursor: pointer;
+    font-size: 16px;
+    color: #888;
+    background: none;
+    border: none;
+    outline: none;
+    transition: color 0.2s, border-bottom 0.2s;
+}
+.tab-btn.active {
+    color: #007bff;
+    border-bottom: 2.5px solid #007bff;
+    font-weight: bold;
+    background: #f3f6fa;
+}
+.tab-content {
+    margin-top: 0;
+}
+body {
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+.chat-container {
+    width: 420px;
+    margin: 40px auto 20px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    padding: 24px 24px 16px 24px;
+    position: relative;
+    z-index: 2;
+}
+.chat-box {
+    height: 280px;
+    overflow-y: auto;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    padding: 12px;
+    background: #f3f6fa;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+#user-input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1.5px solid #d0d7de;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.2s;
+}
+#user-input:focus {
+    border: 1.5px solid #007bff;
+}
+button {
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #007bff 60%, #0056b3 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+button:hover {
+    background: linear-gradient(90deg, #0056b3 60%, #007bff 100%);
+    box-shadow: 0 4px 16px rgba(0,123,255,0.12);
+}
+.user-msg {
+    text-align: right;
+    color: #007bff;
+    margin: 8px 0;
+    background: #eaf3ff;
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 16px 16px 4px 16px;
+    max-width: 80%;
+    float: right;
+    clear: both;
+}
+.bot-msg {
+    text-align: left;
+    color: #333;
+    margin: 8px 0;
+    background: #f0f1f3;
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 16px 16px 16px 4px;
+    max-width: 80%;
+    float: left;
+    clear: both;
+}
+
+.manage-container {
+    width: 420px;
+    margin: 0 auto 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    padding: 20px 24px 18px 24px;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+}
+.manage-container h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #007bff;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+#add-car-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+#car-number {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1.5px solid #d0d7de;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.2s;
+}
+#car-number:focus {
+    border: 1.5px solid #007bff;
+}
+#car-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#car-list li {
+    background: #f3f6fa;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 15px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+#car-list button {
+    background: #ff4d4f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#car-list button:hover {
+    background: #d9363e;
+}

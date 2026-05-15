@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title or '用车管理系统' }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="chat-container">
+    <div class="tab-header">
+        <div class="tab-btn" id="tab-login" onclick="switchTab('login')">登录</div>
+        <div class="tab-btn" id="tab-register" onclick="switchTab('register')">注册</div>
+        <div class="tab-btn" id="tab-chat" onclick="switchTab('chat')">聊天</div>
+    </div>
+    <div class="tab-content" id="tab-content-login">
+        <form id="login-form" onsubmit="return login(event)">
+            <input type="text" id="login-username" placeholder="用户名" required />
+            <input type="password" id="login-password" placeholder="密码" required />
+            <button type="submit">登录</button>
+        </form>
+        <div style="margin-top:10px;">
+            <span>没有账号？</span>
+            <a href="#" onclick="switchTab('register')">注册</a>
+        </div>
+    </div>
+    <div class="tab-content" id="tab-content-register" style="display:none;">
+        <form id="register-form" onsubmit="return register(event)">
+            <input type="text" id="register-username" placeholder="用户名" required />
+            <input type="password" id="register-password" placeholder="密码" required />
+            <button type="submit">注册</button>
+        </form>
+        <div style="margin-top:10px;">
+            <a href="#" onclick="switchTab('login')">返回登录</a>
+        </div>
+    </div>
+    <div class="tab-content" id="tab-content-chat" style="display:none;">
+        <div class="chat-box" id="chat-box"></div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="请输入用车申请，如：申请用车 1" />
+            <button onclick="sendMessage()">发送</button>
+        </div>
+    </div>
+</div>
+<script src="/static/main.js"></script>
+</body>
+</html>
